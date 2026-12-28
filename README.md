@@ -63,17 +63,26 @@ The application checks that all fields are provided, the amount is numeric and g
 ## Project structure
 
 ```text
-SpendWise/
+SpendWise-Flask-Minor-Project/
+│
 ├── app.py
 ├── requirements.txt
 ├── README.md
-├── expenses.db          # created automatically when the app runs
+├── .gitignore
+│
 ├── templates/
 │   ├── index.html
 │   └── about.html
-└── static/
-    └── style.css
-├── one-page summary pdf
+│
+├── static/
+│   └── style.css
+│
+└── screenshots/
+    ├── dashboard.png
+    ├── expense_added.png
+    ├── category_breakdown.png
+    ├── validation.png
+    └── about.png
 
 ```
 
