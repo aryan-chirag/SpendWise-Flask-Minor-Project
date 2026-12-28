@@ -1,66 +1,39 @@
 # SpendWise – Personal Expense Tracker
 
-SpendWise is a beginner-friendly expense tracker built with Python and Flask. It allows a user to add, view and delete expenses, see total spending, and view category-wise totals.
+A simple and user-friendly personal expense tracking web application built using **Python Flask and SQLite**. SpendWise allows users to record daily expenses, organize them by category, monitor total expenditure, and manage their expense records through a clean web interface.
 
-## Features
-- Add expenses with a name, amount, category and date.
-- View recorded expenses.
-- Calculate total spending.
-- Display category-wise spending.
-- Delete an expense.
-- Validate form input and show friendly messages.
-- Store data locally in an SQLite database.
+**Developed as a **Flask Mini Project** under the Unlox learning program.**
 
-## Requirements
-- Python 3.9 or newer
-- pip
+##
 
-## Run the project
+---
 
-1. Open a terminal in the project folder.
-2. Create a virtual environment:
+## ✨ Features
 
-   ```bash
-   python -m venv venv
-   ```
+- **Add Expenses:** Record expenses with a title, amount, category, and date.
+- **View Expenses:** Display saved expense records on the dashboard.
+- **Delete Expenses:** Remove individual expense records.
+- **Expense Summary:** Automatically calculate total expenditure.
+- **Category-wise Breakdown:** Organize expenses into categories for easier tracking.
+- **Input Validation:** Handle empty and invalid form submissions with friendly error messages.
+- **Persistent Storage:** Store expense records locally using SQLite.
+- **About Page:** Provides information about the application.
 
-3. Activate it on Windows PowerShell:
+---
 
-   ```powershell
-   .\venv\Scripts\Activate.ps1
-   ```
+## 🛠️ Technologies Used
 
-   If PowerShell blocks activation, run `venv\Scripts\python.exe -m pip install -r requirements.txt` and then `venv\Scripts\python.exe app.py`.
+| Technology | Purpose                |
+| ---------- | ---------------------- |
+| Python     | Core application logic |
+| Flask      | Backend web framework  |
+| SQLite     | Local database         |
+| HTML       | Web page structure     |
+| CSS        | Interface styling      |
 
-4. Install Flask:
+---
 
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-5. Start the application:
-
-   ```bash
-   python app.py
-   ```
-
-6. Open http://127.0.0.1:5000 in your browser.
-
-The SQLite database file (`expenses.db`) is created automatically when the application starts.
-
-## Main routes
-
-| Route | Method | Purpose |
-|---|---|---|
-| `/` | GET | Displays the dashboard and expenses |
-| `/add` | POST | Validates and saves a submitted expense |
-| `/delete/<expense_id>` | POST | Deletes an expense |
-| `/about` | GET | Displays project information |
-
-## Validation
-The application checks that all fields are provided, the amount is numeric and greater than zero, and the selected category is valid. Friendly messages are displayed when validation fails.
-
-## Project structure
+## 📂 Project Structure
 
 ```text
 SpendWise-Flask-Minor-Project/
@@ -84,9 +57,131 @@ SpendWise-Flask-Minor-Project/
     ├── validation.png
     ├── validation_2.png
     └── about.png
-    
+
 
 ```
 
-## Note
-This is a local educational mini project, not a production financial application.
+The SQLite database is created automatically when the application runs.
+
+---
+
+## ⚙️ Installation & Setup
+
+Follow these steps to run SpendWise locally.
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/aryan-chirag/SpendWise-Flask-Minor-Project.git
+```
+
+### 2. Open the Project Directory
+
+```bash
+cd SpendWise-Flask-Minor-Project
+```
+
+### 3. Create a Virtual Environment
+
+```bash
+python -m venv venv
+```
+
+### 4. Activate the Virtual Environment
+
+**Windows:**
+
+```bash
+venv\Scripts\activate
+```
+
+**Linux / macOS:**
+
+```bash
+source venv/bin/activate
+```
+
+### 5. Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 6. Run the Application
+
+```bash
+python app.py
+```
+
+Open your browser and visit:
+
+```text
+http://127.0.0.1:5000/
+```
+
+---
+
+## 🔗 Application Routes
+
+The application uses Flask routing and HTTP methods to handle user requests.
+
+| Route                      | HTTP Method | Description                           |
+| -------------------------- | ----------- | ------------------------------------- |
+| `/`                        | GET         | Displays the main expense dashboard.  |
+| `/add`                     | POST        | Processes and saves a new expense.    |
+| `/delete/<int:expense_id>` | POST        | Deletes an expense using its ID.      |
+| `/about`                   | GET         | Displays information about SpendWise. |
+
+---
+
+## 🗄️ Database
+
+SpendWise uses **SQLite** for local data storage.
+
+Expense records are stored in a database table and retrieved when the dashboard is loaded. This allows previously added expenses to remain available after restarting the application.
+
+No separate database server is required.
+
+---
+
+## 🧪 Testing
+
+The application can be tested using the following scenarios:
+
+| Test Case                  | Expected Result                             |
+| -------------------------- | ------------------------------------------- |
+| Add a valid expense        | Expense is saved and displayed.             |
+| Submit an empty form       | Friendly validation message appears.        |
+| Enter an invalid amount    | Invalid input is rejected.                  |
+| Delete an existing expense | Selected expense is removed.                |
+| Open the About page        | Project information is displayed.           |
+| Restart the application    | Previously saved expenses remain available. |
+
+---
+
+## 🎯 Learning Outcomes
+
+Through this project, I gained practical experience with:
+
+- Building web applications using Python Flask.
+- Understanding Flask routes and HTTP GET/POST methods.
+- Processing HTML form submissions.
+- Implementing basic input validation.
+- Connecting a Flask application to an SQLite database.
+- Performing database operations.
+- Organizing a web application using templates and static files.
+- Using Git and GitHub for version control and project documentation.
+
+---
+
+## 📄 Project Information
+
+**Project:** SpendWise – Personal Expense Tracker
+**Project Type:** Flask Mini Project
+**Framework:** Python Flask
+**Database:** SQLite
+**Developer:** Aryan Chirag
+
+---
+
+*Built as a learning project to apply fundamental concepts of Python Flask and web application development.*
