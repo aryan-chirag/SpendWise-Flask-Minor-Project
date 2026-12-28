@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | SpendWise</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header class="topbar">
+        <a class="brand" href="{{ url_for('home') }}"><span class="brand-mark">S</span> SpendWise</a>
+        <nav><a href="{{ url_for('home') }}">Dashboard</a><a class="active" href="{{ url_for('about') }}">About</a></nav>
+    </header>
+    <main class="container about-container">
+        <p class="eyebrow">ABOUT THE PROJECT</p>
+        <h1>Small steps towards<br>better money habits.</h1>
+        <p class="about-lead">SpendWise is a beginner-friendly personal expense tracker built using Python and Flask. It helps users record daily spending and understand how expenses are distributed across categories.</p>
+        <section class="panel">
+            <h2>What can it do?</h2>
+            <ul class="feature-list">
+                <li>Add an expense with its name, amount, category and date.</li>
+                <li>View all saved transactions in one place.</li>
+                <li>See total spending and category-wise totals.</li>
+                <li>Delete an expense that was added by mistake.</li>
+                <li>Validate form data and display friendly messages.</li>
+            </ul>
+        </section>
+        <a class="back-link" href="{{ url_for('home') }}">← Back to dashboard</a>
+        <footer>SpendWise <span>•</span> A simple Flask mini project</footer>
+    </main>
+</body>
+</html>
