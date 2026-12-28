@@ -73,6 +73,8 @@ SpendWise/
 │   └── about.html
 └── static/
     └── style.css
+├── one-page summary pdf
+
 ```
 
 ## Note
