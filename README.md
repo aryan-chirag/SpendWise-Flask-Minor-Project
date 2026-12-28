@@ -4,9 +4,6 @@ A simple and user-friendly personal expense tracking web application built using
 
 **Developed as a **Flask Mini Project** under the Unlox learning program.**
 
-##
-
----
 
 ## ✨ Features
 
