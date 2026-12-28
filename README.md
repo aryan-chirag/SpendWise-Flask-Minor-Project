@@ -82,7 +82,9 @@ SpendWise-Flask-Minor-Project/
     ├── expense_added.png
     ├── category_breakdown.png
     ├── validation.png
+    ├── validation_2.png
     └── about.png
+    
 
 ```
 
